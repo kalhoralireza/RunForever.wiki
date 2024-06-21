@@ -4,5 +4,3 @@
 **Windows Persistence**
 - Startup Folder
 - Windows Registries
-    - Index
-    - `Run` and `RunOnce`
