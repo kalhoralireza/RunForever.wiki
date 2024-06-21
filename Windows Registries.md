@@ -1,4 +1,10 @@
-# 0. Windows Registries
+# Index
+- [0. User vs System-wide Registry Entries](#0-user-vs-system-wide-registry-entries)
+- [1. `Run` and `RunOnce` Registry Keys](#1-run-and-runonce-registry-keys)
+    - [1.1 How to run?](#11-how-to-run)
+    - [1.2 References](#12-references)
+
+# 0. User vs System-wide Registry Entries
 - User-specific registry entries are served under `HKEY_CURRENT_USER` (`HKCU`) and will apply only to the current user.
 - System-wide registry entries are served under `HKEY_LOCAL_MACHINE` (`HKLM`) and will apply to everyone.
 
