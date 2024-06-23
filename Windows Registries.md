@@ -77,3 +77,4 @@ Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlo
 
 ## References
 - [Userinit](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc939862(v=technet.10))
+- [Taskman](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc957402(v=technet.10)?redirectedfrom=MSDN)
