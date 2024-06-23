@@ -27,13 +27,13 @@ Use `Run` or `RunOnce` registry keys to make a program run when a user logs on. 
 
 ## 1.1 How to run?
 - CMD:
-```
+```batch
 reg add HKLM\Software\Microsoft\Windows\CurrentVersion\Run /v "<any-entry-name>" /t REG_EXPAND_SZ /d "<path-to-binary>" /f
 ```
 > `REG_EXPAND_SZ` is a data type used in the Windows registry. It stores a string value that can contain references to environment variables.
 
 - PowerShell:
-```
+```powershell
 New-ItemProperty -Path HKLM:\Software\Microsoft\Windows\CurrentVersion\Run -Name "<any-entry-name>" -PropertyType ExpandString -Value "<path-to-binary>"
 ```
 
@@ -56,22 +56,22 @@ The specific registry entries within Winlogon that can be used to run a binary f
 `Userinit.exe` is an application that is executed by `MSGina.dll` when the user has logged on. Multiple executables can be specified by separating them with commas. Each executable will be launched sequentially.
 ### 2.1.1 How to run?
 - CMD:
-```
+```batch
 reg add "HKLM\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" /v Userinit /t REG_SZ /d "C:\Windows\system32\userinit.exe,<path-to-binary>" /f
 ```
 - PowerShell:
-```
+```powershell
 Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon" -Name "Userinit" -Value "C:\Windows\system32\userinit.exe,<path-to-binary>"
 ```
 ## 2.2 Taskman
 The `Taskman` entry specifies an alternative task manager to run. If this value is set, the specified executable will be launched instead of the default task manager.
 ### 2.2.1 How to run?
 - CMD:
-```
+```batch
 reg add "HKLM\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" /v Taskman /t REG_SZ /d "<path-to-binary>" /f
 ```
 - PowerShell:
-```
+```powershell
 Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon" -Name "Taskman" -Value "<path-to-binary>"
 ```
 
