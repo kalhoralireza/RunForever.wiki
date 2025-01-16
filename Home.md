@@ -8,4 +8,7 @@ RunForever is a comprehensive and continuously updated repository documenting al
     - [1.2. Windows Registries](https://github.com/kalhoralireza/RunForever/wiki/Windows-Registries)
         - [1.2.1. `Run` and `RunOnce`](https://github.com/kalhoralireza/RunForever/wiki/Windows-Registries#1-run-and-runonce-registry-keys)
         - [1.2.2. Winlogon\Userinit](https://github.com/kalhoralireza/RunForever/wiki/Windows-Registries#21-userinit)
-        - [1.2.3. Winlogon\Taskman](https://github.com/kalhoralireza/RunForever/wiki/Windows-Registries#22-taskman) 
+        - [1.2.3. Winlogon\Taskman](https://github.com/kalhoralireza/RunForever/wiki/Windows-Registries#22-taskman)
+    - [1.3. Task Scheduler](https://github.com/kalhoralireza/RunForever/wiki/Task-Scheduler)
+    
+    
